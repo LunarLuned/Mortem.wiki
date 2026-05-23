@@ -130,9 +130,9 @@
      
     - Hunger punishment system
        - 8 hunger (4 bars) you get an attribute of slowness applied to you, half of what Slowness I would normally be
-       - 4 hunger (2 bars) you get Weakness I
+       - 4 hunger (2 bars) you get Stagnated I
        - 3 hunger (1 1/2 bars) the attribute from before is doubled, equalling what Slowness I would normally be
-       - 2 hunger (1 bar) you get Weakness II
+       - 2 hunger (1 bar) you get Stagnated II
        - Like vanilla, at no hunger you take damage
      
     * Farming major revamp
