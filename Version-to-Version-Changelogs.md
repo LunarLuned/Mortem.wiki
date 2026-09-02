@@ -1,6 +1,7 @@
 Hi, If you're new wanting to see the full changelog for the mod, please go to the other changelog. This one is specifically for the new version release; what's different from the beta-1.0.0 versus full 1.0.0 . May be a bit confusing, sorry.
 
-Mortem Changelog -
+Mortem Beta 1.0 to Mortem 1.0.0 -
+
 * Pumpkin Pie is now a block-based food, similar to Cake and Mortem's Apple Pie. It gives the most saturation and food of any block-based food, and can also be split into slices like the other two.
 * Shredded Flesh and Beef Jerky foods
    * Shredded Flesh is gained by throwing rotten flesh on a saw table, cooked form will give Beef Jerky
