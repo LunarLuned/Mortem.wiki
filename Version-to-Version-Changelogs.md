@@ -1,6 +1,6 @@
 This page is for each version's changelog in order of the last version it was to now. This will always have what the newest version of the mod changed or added from the old version. If you just want the changelog that the MOD does to the BASE GAME, click [HERE](https://github.com/LunarLuned/Mortem/wiki/Changelog).
 
-# Mortem Beta 1.0 to Mortem 1.0.0 -
+# Mortem Beta 1.0 to Mortem 1.0.0
 
 * Pumpkin Pie is now a block-based food, similar to Cake and Mortem's Apple Pie. It gives the most saturation and food of any block-based food, and can also be split into slices like the other two.
 * Shredded Flesh and Beef Jerky foods
