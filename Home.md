@@ -1,3 +1,7 @@
+# WORK IN PROGRESS. 
+
+**This Wiki page will explain everything about the mod, and help with any progression that may not be easily understandable; even though any progression changes should be explainable from structures, advancements and recipes in the game.**
+
 ### A fabric mod creating a 'soft conversion' of Minecraft; adding a harder challenge to the game while touching up on many things left behind and forgotten.
 
 * Going back and giving as many disregarded items and blocks uses as possible
