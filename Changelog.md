@@ -35,15 +35,15 @@ A lovely adventure to follow while this page grows.
        * Wither now should hover closer to the ground
        * Wither has a slamdown attack with buildup
      
-    - Ender Dragon's receivable damage is capped to 35 (17.5 hearts), Health is increased from to 300 (prev 200), Armor to 20 (prev 0), and explosion proof (bed bombing etc) 
+     - Ender Dragon's receivable damage is capped to 35 (17.5 hearts), Health is increased to 300 (prev 200), Armor to 20 (prev 0), and explosion proof (bed bombing etc) 
      
-    - TNT activates on right click
+     - TNT activates on right click
        - 1 Charcoal and 1 Sand makes 2 gunpowder
        - TNT crafting is now only 4 gunpowder and 4 sand makes 2 TNT
       
-    * Copper and Gold tools can now harvest Gold (previously, gold could not harvest itself)
+     * Copper and Gold tools can now harvest Gold (previously, gold could not harvest itself)
 
-    - Iron Ore is replaced with Hardened Iron Ore.
+     - Iron Ore is replaced with Hardened Iron Ore.
       - Blowing up Hardened Iron Ore will weaken it to normal Iron Ore; allowing the iron to be mined with a stone pickaxe. 
       - when broken with a stone pickaxe, it only gives you 1-4 iron nuggets
       - with a Copper Pickaxe, you get 3-6 nuggets per block
@@ -53,40 +53,40 @@ A lovely adventure to follow while this page grows.
 
      *  Ruined Portal and Shipwreck Treasure loot tweaked
  
-    - When hitting Endermen in a boat, the boat will break and the Enderman will teleport.
+     - When hitting Endermen in a boat, the boat will break and the Enderman will teleport.
        - Endermen now have 4 armor points, previously 0.
        - Endermen stun shields (5s)
        - Endermen aggro other endermen nearby when stared or hit at
      
-    - Iron Golems have a 32.5% chance to drop 1-5 iron nuggets
+     - Iron Golems have a 32.5% chance to drop 1-5 iron nuggets
         - Iron Golems can be healed from Iron Nuggets (1 heart), iron ingots (20 hearts)
         - Iron Golems can spawn more longer
         - Iron Golems health is halved to 50, but has 15 armor
      
-    - Tools and Weapons with enchantments will not break, rather just stop working at <= 3 durability.
+     - Tools and Weapons with enchantments will not break, rather just stop working at <= 3 durability.
        - Mending is unobtainable
      
-    * Fireproof and Floating Item tags.
+     * Fireproof and Floating Item tags.
       * Blaze Rods, Blaze Powder, Nether Star, Magma Cream and Ghast Tears nolonger burn
       * Nether Star and Dragon Egg now floats in the air when in item form.
 
-    * Trident recipe
+     * Trident recipe
 
-    - Natural regeneration is nerfed
+     - Natural regeneration is nerfed
      
-    - Stagnated is a potion effect that lessens the natural regeneration, by increments of 5% per level. Regeneration 2 can cancel out Stagnated at the cost of half of it's duration when applied.
+     - Stagnated is a potion effect that lessens the natural regeneration, by increments of 5% per level. Regeneration 2 can cancel out Stagnated at the cost of half of it's duration when applied.
      
-    - Campfires can burn logs incredibly fast for charcoal return, and give regen to players who are within 4 blocks of a burning campfire. 
+     - Campfires can burn logs incredibly fast for charcoal return, and give regen to players who are within 4 blocks of a burning campfire. 
          - Campfires burn out if uncovered while rain starts.
          - Campfires set you on fire and spread fire nearby
          - Campfires do not start lit, can be lit with torches, sticks or flint and steel.
      
-    - Stone Copper Ore drops are nerfed while deepslate retains the same drop rate
+     - Stone Copper Ore drops are nerfed while deepslate retains the same drop rate
      
-    - Surface Structure loot tables are nerfed in their valuables to balance with the changes implemented
+     - Surface Structure loot tables are nerfed in their valuables to balance with the changes implemented
        - End city max-enchanted diamond armor always generates with Curse of Vanishing 
      
-    - Anvil has semi-rework where experience cost nolonger scales and experience cost only applies when an item is enchanted, otherwise 'free' on XP cost
+     - Anvil has semi-rework where experience cost nolonger scales and experience cost only applies when an item is enchanted, otherwise 'free' on XP cost
        - Anvils can be repaired with Iron Ingots by one state
      
     - Resin clumps work as a 'repair-all' material that fixes metal-based items (copper, chain, iron, gold, diamond)
@@ -126,37 +126,37 @@ A lovely adventure to follow while this page grows.
        - Explosion Proof Blocks tag
        - Stone blast resistance has been lowered to make blast mining more feasible
      
-    - Trident Enchantments have major buffs
+     - Trident Enchantments have major buffs
        - Impaling now increases damage based off of if the attacker or the victim are in water or rain
        - If both parties are in the water, the damage is increased with a changed calculation
        - Tridents with Loyalty now return if thrown into the void
-    - New Trident Enchantment: Ricochet
+     - New Trident Enchantment: Ricochet
        - Ricochet will fling itself up to 4 times around the mob the trident hits and nearby mobs. If there are no nearby mobs, it will simply land like normal (Incompatible with Impaling)
 
-   - More items are now repairable
-     - bow & crossbow repairs with string
-     - trident repair with prismarine and crystals
-     - flint and steel repair with iron nuggets
-     - shears repair with iron nuggets
-     - shield repairs with iron
+     - More items are now repairable
+       - bow & crossbow repairs with string
+       - trident repair with prismarine and crystals
+       - flint and steel repair with iron nuggets
+       - shears repair with iron nuggets
+       - shield repairs with iron
 
-   * Compasses and Maps now show Coordinates and the direction you're facing while in your main or off hand.
+     * Compasses and Maps now show Coordinates and the direction you're facing while in your main or off hand.
    
-   * Durability shows up on items now
+     * Durability shows up on items now
 
-   * Players who are invisible's names are redacted when killing someone
+     * Players who are invisible's names are redacted when killing someone
 
-   * Protection replaced with Physical Protection (now only protects damage that isnt other Protections, like projectile, blast, fire, fall damage)
-      * Physical Protection ench table weight lowered (15 to 5) closer to Projectile Protection weight (which was increased from 5 to 7)     
+     * Protection replaced with Physical Protection (now only protects damage that isnt other Protections, like projectile, blast, fire, fall damage)
+        * Physical Protection ench table weight lowered (15 to 5) closer to Projectile Protection weight (which was increased from 5 to 7)     
 
-   * Three new advancements (Thats My Jam! and A Farmer's Delight, Mass Outbreak)
+     * Three new advancements (Thats My Jam! and A Farmer's Delight, Mass Outbreak)
 
-    - Infection potions using a mundane or thick potion with rotten flesh
-       - Immunity potions can be brewed off of curing an infection potion with a golden apple in the brewing stand (Extended with Enchanted Golden Apple)
-       - Immunity effect damages Zombies, killing them quickly
-         * Potions of Rot can be brewed off of Infection Potions and a Wither Rose
+      - Infection potions using a mundane or thick potion with rotten flesh
+         - Immunity potions can be brewed off of curing an infection potion with a golden apple in the brewing stand (Extended with Enchanted Golden Apple)
+         - Immunity effect damages Zombies, killing them quickly
+           * Potions of Rot can be brewed off of Infection Potions and a Wither Rose
      
-    - Elixirs are new consumable, made with a milk bucket, honey bottle, charcoal and each elixir's special ingredient. The base elixirs work as a one time item that removes a chunk of potion effects at a time. There are Enhanced variants that give an eight minute immunity to the effects that they remove.
+     - Elixirs are new consumable, made with a milk bucket, honey bottle, charcoal and each elixir's special ingredient. The base elixirs work as a one time item that removes a chunk of potion effects at a time. There are Enhanced variants that give an eight minute immunity to the effects that they remove.
        - Elixir of Poison - removes poison, wither, hunger, nausea, mining fatigue, infected, fungally infected (grants Regen 1 for 10s, extra recipe item is a fermented spider eye)
        - Elixir of Misfortune - removes darkness, levitation, infested, oozing, slow falling, weaving, wind charged (grants Resistance 1 for 10s, extra recipe item is a glowstone)
        - Enhanced Elixir of Misfortune also provides Luck, which has been reworked*
