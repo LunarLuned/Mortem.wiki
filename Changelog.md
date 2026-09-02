@@ -1,4 +1,4 @@
-
+# This is the mod's entire changelog, every single thing it adds to the game of Minecraft with it's many many mixins and java class files. A lovely adventure to follow while this page grows.
 
     - Zombies can infect mobs, chance to infect lowers with defense from armor, can be cured similarly to Zombie Villagers
      
